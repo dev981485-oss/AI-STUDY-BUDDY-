@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Study Partner",
+  "description": "A comprehensive browser-based AI study companion for students featuring smart tutoring, study planning, and progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

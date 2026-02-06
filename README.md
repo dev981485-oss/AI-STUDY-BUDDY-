@@ -1,2 +1,20 @@
-# AI-STUDY-BUDDY-
-AI Study Buddy ek Flutter-based AI education app hai jo students ko 24×7 personal AI teacher provide karta hai. Isme text, image ya voice se doubts solve hote hain, smart study planner, AI notes, daily quizzes aur progress tracking milta hai. App Indian students ke liye simple, affordable aur effective learning par focus karta hai.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/drive/1E1f0P2tCUCEH0bj2m0dkRGg5LW8XDH5S
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
